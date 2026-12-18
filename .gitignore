@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+worker/node_modules/
+functions/
+
+# Build outputs
+frontend/dist/
+worker/lib/
+desktop/build/
+DriveGuard.exe
+
+# Environment & Secrets (NEVER COMMIT)
+driveguard-config.json
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+worker/.env
+worker/.env.local
+*service-account*.json
+*serviceAccount*.json
+firebase-adminsdk-*.json
+
+# Firebase
+.firebase/
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+pubsub-debug.log
+
+# Python / OS / IDE
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

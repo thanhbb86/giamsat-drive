@@ -1,0 +1,7 @@
+{
+  "_huong_dan": "Doi ten file nay thanh driveguard-config.json (dat cung thu muc voi DriveGuard.exe) khi muon ket noi Supabase that ma khong can dong goi lai .exe",
+  "remoteUrl": "",
+  "supabaseUrl": "https://your-project-ref.supabase.co",
+  "supabaseAnonKey": "",
+  "vapidPublicKey": ""
+}
