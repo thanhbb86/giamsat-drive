@@ -10,4 +10,4 @@
 - Nếu gặp lỗi `UNABLE_TO_VERIFY_LEAF_SIGNATURE` khi chạy `npm install` trên Windows có proxy/chứng chỉ hệ thống, sử dụng biến môi trường chuẩn của Node.js: `$env:NODE_OPTIONS="--use-system-ca"`.
 
 ## DANH SÁCH LỖI ĐÃ KHÓA
-- *(Chưa có lỗi phát sinh từ người dùng cần khóa — mọi bản vá sau này sẽ được gắn `# @FIXED:` / `// @FIXED:` và ghi nhận tại đây).*
+- **Lỗi `@supabase/supabase-js@2.120+` trên GitHub Actions Node 20 (`Error: Node.js detected but native WebSocket not found`):** Đã cố định nâng `node-version: 22` trong `.github/workflows/drive-monitor.yml` và `.github/workflows/deploy-pages.yml` (`engines.node >= 22` trong `worker/package.json`). Không hạ về Node 20.

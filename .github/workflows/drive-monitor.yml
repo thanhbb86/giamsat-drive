@@ -18,10 +18,11 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Setup Node.js 20
+      # @FIXED: Nâng Node.js 22 vì @supabase/supabase-js@2.120+ yêu cầu native WebSocket (tránh lỗi Node 20) - Không được xóa logic này
+      - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
           cache-dependency-path: worker/package-lock.json
 

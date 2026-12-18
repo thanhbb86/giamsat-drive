@@ -4,7 +4,7 @@
   "description": "Google Drive 24/7 Monitoring Worker for DriveGuard (Supabase + GitHub Actions + Telegram + VAPID Web Push)",
   "main": "lib/worker.js",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
     "build": "tsc",
@@ -12,7 +12,8 @@
     "worker:once": "tsx src/worker.ts --once",
     "worker:watch": "tsx src/worker.ts",
     "bootstrap:admin": "tsx src/bootstrapAdmin.ts",
-    "vapid:generate": "tsx src/generateVapidKeys.ts"
+    "vapid:generate": "tsx src/generateVapidKeys.ts",
+    "check": "tsx src/checkSetup.ts"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.49.1",
