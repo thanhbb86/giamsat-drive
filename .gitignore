@@ -8,7 +8,9 @@ functions/
 frontend/dist/
 worker/lib/
 desktop/build/
+desktop/installer_payload/
 DriveGuard.exe
+DriveGuard-Setup.exe
 
 # Environment & Secrets (NEVER COMMIT)
 driveguard-config.json

@@ -48,8 +48,9 @@ giamsat_drive/
 
 ## Khởi chạy nhanh trên Máy tính Windows
 
-- **`DriveGuard.exe`**: Bấm đúp để mở ngay cửa sổ ứng dụng Desktop Windows. Khi chưa cấu hình Supabase, bấm **"Xem thử (Admin)"** và thử nút **"Giả lập xóa file khẩn"** để kiểm tra còi báo + banner đỏ ngay lập tức.
-- **`KhoiChay_DriveGuard.bat`**: Mở bản Web PWA cục bộ tại `http://localhost:5173`.
+- **`DriveGuard-Setup.exe`** *(Khuyên dùng)*: Trình cài đặt chính thức lên ổ `C:` (mặc định `C:\Users\<User>\AppData\Local\Programs\DriveGuard`), mở **online trực tiếp từ GitHub Pages** (`https://thanhbb86.github.io/giamsat-drive/`) trong cửa sổ Windows độc lập (WebView2 gốc, KHÔNG dùng `localhost:5173`, KHÔNG chạy trên nền Chrome), tự tạo shortcut Desktop/Start Menu và hỗ trợ gỡ cài đặt chuẩn trong Windows Settings.
+- **`DriveGuard.exe`**: Bản chạy trực tiếp (portable) không cần cài đặt — tự nạp `driveguard-config.json` (mở thẳng GitHub Pages online) và lưu bền vững phiên đăng nhập tại `%LOCALAPPDATA%\DriveGuard\webview_data`.
+- **`KhoiChay_DriveGuard.bat`**: Mở nhanh bản Web PWA cục bộ tại `http://localhost:5173`.
 - **`KhoiChay_Worker_GiamSat.bat`**: Chạy tiến trình quét Google Drive mỗi 60 giây trên máy tính Windows (song song hoặc thay thế GitHub Actions).
 
 ---

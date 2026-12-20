@@ -5,7 +5,7 @@ a = Analysis(
     ['driveguard_desktop.py'],
     pathex=[],
     binaries=[],
-    datas=[('e:/cac ung dung tu dong cua BC TC/antigravity/giamsat_drive/frontend/dist', 'web')],
+    datas=[('e:/cac ung dung tu dong cua BC TC/antigravity/giamsat_drive/frontend/dist', 'web'), ('e:/cac ung dung tu dong cua BC TC/antigravity/giamsat_drive/desktop/driveguard.ico', '.')],
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
